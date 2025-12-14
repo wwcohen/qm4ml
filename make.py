@@ -1,3 +1,8 @@
+"""py make.py stub -- chap_name K --chap_title TITLE > K-title.html
+
+Prints a HTML stub file that can be edited.
+"""
+
 import fire
 
 header = """
